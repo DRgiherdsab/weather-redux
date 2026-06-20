@@ -1,9 +1,12 @@
-const Form = ({getWeather}) => {
+
+
+const Form = ({getW}) => {
+
 
     const handleClickSubmit = e => {
         e.preventDefault();
         const city = e.currentTarget.city.value.trim();
-        getWeather(city);
+        getW(city);
     }
 
     return (
